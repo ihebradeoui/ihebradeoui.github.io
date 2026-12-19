@@ -11,19 +11,22 @@
 
   <main class="page-content">
     <p class="meta">
-      Effective 2 December 2026 · Applies to Volley for Android
+      Effective 19 December 2026 · Applies to Volley for Android
       (com.cosmicworlds.volley)
     </p>
     <section class="summary" aria-labelledby="short">
       <h2 id="short">The short version</h2>
       <ul>
         <li>
-          You don't make an account, and we never ask for your name, email or
-          phone number.
+          You don't make an account with us, and we never ask for your name,
+          email or phone number.
         </li>
         <li>
-          Your progress, coins and settings are saved only on your phone. We
-          don't receive them.
+          Your progress, coins and items are saved on your phone and, if you're
+          signed in to Google Play Games, also in your own Google account
+          through Play Games Saved Games, so you can get them back on a new
+          phone. Your settings stay on your phone. We don't receive any of it on
+          servers of our own.
         </li>
         <li>
           Ads are shown only when you choose to watch one. Our ad partner,
@@ -44,37 +47,119 @@
       choices you have.
     </p>
 
-    <h2>Information saved on your phone</h2>
+    <h2>Information the game saves</h2>
     <p>
-      To keep your game going between sessions, Volley stores the following on
-      your device only:
+      To keep your game going between sessions, Volley saves the following on
+      your phone:
     </p>
     <ul>
       <li>
-        Your progress: the stage you've reached and your XP toward the next one.
+        Your progress: the stage you've reached and your XP toward the next one,
+        whether you've finished the tutorial, the story pages you've found and
+        the bosses you've met and beaten.
       </li>
       <li>
-        Your coins and the power-ups you've bought (shields, invincibility,
-        bombs).
+        Your coins, the power-ups you've bought (shields, invincibility, bombs),
+        and the bows and outfits you own.
       </li>
       <li>
-        Your best results, such as the furthest room reached and your fastest
-        win.
+        Your best results, such as the furthest room reached, your fastest win
+        and how many runs you've played.
+      </li>
+      <li>
+        The order numbers and purchase tokens of coin purchases, so that a
+        purchase is never credited twice.
+      </li>
+      <li>
+        A random ID made for each installation of the game, used only to keep
+        each installation's coin and power-up counts apart. It isn't linked to
+        your advertising ID or your phone's hardware.
       </li>
       <li>
         Your settings (music and sound volume, screen shake, damage numbers) and
-        whether you've finished the tutorial.
-      </li>
-      <li>
-        The order numbers of coin purchases, so that a purchase is never
-        credited twice.
+        the bow, outfit and stage you've picked.
       </li>
     </ul>
+
+    <h2>Cloud save</h2>
     <p>
-      This information never leaves your phone and is not sent to us.
-      Uninstalling Volley, or clearing its data in your phone's settings,
-      deletes it.
+      Since version 7, Volley also keeps a copy of your save in
+      <a
+        href="https://developer.android.com/games/pgs/savedgames"
+        target="_blank"
+        rel="noopener"
+        >Google Play Games Saved Games</a
+      >, stored by Google in your own Google account. The game signs in to Google
+      Play Games automatically with the Play Games account on your phone; there
+      is no separate account to make. When the game starts, when you come back
+      to it, after each run and after a purchase, it reads the cloud copy,
+      merges it with the save on your phone, and writes the result back. This
+      lets you get your progress back after reinstalling the game or on another
+      phone.
     </p>
+    <p>
+      The cloud copy holds everything in the list above except your settings and
+      the bow, outfit and stage you've picked, which stay on your phone. It
+      doesn't include your name, email address or Play Games player ID: the game
+      doesn't read or keep them. If you aren't signed in to Google Play Games,
+      or you're offline, nothing is uploaded and the game carries on with the
+      save on your phone.
+    </p>
+    <p>
+      Google stores the cloud copy and handles your Play Games sign-in under
+      <a
+        href="https://policies.google.com/privacy"
+        target="_blank"
+        rel="noopener"
+        >Google's Privacy Policy</a
+      >. Google's Play Games software may also collect diagnostic and usage
+      information about itself, as described in
+      <a
+        href="https://developer.android.com/games/pgs/data-collection"
+        target="_blank"
+        rel="noopener"
+        >Google's Play Games Services data disclosure</a
+      >. Only you, signed in to your Google account, can reach your cloud copy
+      through the game. We can't see it.
+    </p>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li>
+        <strong>On your phone:</strong> uninstalling Volley, or clearing its
+        data in your phone's settings, deletes the save on your phone.
+      </li>
+      <li>
+        <strong>In the cloud:</strong> uninstalling no longer removes the cloud
+        copy. If you reinstall while signed in to Google Play Games, your save
+        comes back. To delete the cloud copy, go to your
+        <a
+          href="https://play.google.com/games/profile"
+          target="_blank"
+          rel="noopener"
+          >Play Games profile</a
+        >, where you can delete the data Google keeps for Volley, or delete your
+        whole Play Games account and its data (also possible from your
+        <a
+          href="https://myaccount.google.com"
+          target="_blank"
+          rel="noopener"
+          >Google Account</a
+        >). The game has no button to delete it, and because it's in your Google
+        account, we can't delete it for you.
+      </li>
+      <li>
+        To remove everything, uninstall Volley (or clear its data) first, then
+        delete the cloud copy. If the game is still installed and signed in, it
+        uploads the save on your phone again the next time it runs.
+      </li>
+      <li>
+        If Android backup is turned on for your phone, Android may also keep a
+        backup of the game's phone data, settings included, in your Google
+        account, as it does for most apps. You can manage it in your phone's
+        backup settings.
+      </li>
+    </ul>
 
     <h2>Advertising</h2>
     <p>
@@ -134,8 +219,9 @@
         rel="noopener"
         >Google's Privacy Policy</a
       >. We never receive your name, card number or billing address. The game
-      only receives confirmation that a purchase succeeded and its order number,
-      which it keeps on your phone as described above.
+      only receives confirmation that a purchase succeeded, with its order number
+      and purchase token, which it keeps in your save (on your phone and in your
+      cloud save) as described above.
     </p>
 
     <h2>Who we share information with</h2>
@@ -158,6 +244,22 @@
             <td>Google Play</td>
             <td>Installing the game and processing coin purchases</td>
             <td>Your Google account and payment details, handled by Google</td>
+          </tr>
+          <tr>
+            <td>
+              Google Play Games Services (<a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener"
+                >privacy policy</a
+              >)
+            </td>
+            <td>Signing in to Play Games and keeping your cloud save</td>
+            <td>
+              Your game save (progress, coins, items, purchase order numbers and
+              tokens, install IDs), your Play Games account, and diagnostic and
+              usage data about the Play Games software
+            </td>
           </tr>
         </tbody>
       </table>
@@ -183,16 +285,18 @@
       Kingdom or California), you may have the right to access, correct or
       delete personal information about you, and to object to its use for
       personalized advertising. Because we keep no personal information on our
-      own servers, the information described above is either only on your phone
-      (which you can delete at any time) or held by Unity and Google. You can
+      own servers, the information described above is either on your phone, in
+      your own Google account as your cloud save (both of which you can delete
+      at any time, as described above), or held by Unity and Google. You can
       make requests to them through their privacy policies linked above, and
       you're always welcome to contact us for help.
     </p>
 
     <h2>Security</h2>
     <p>
-      The game stores nothing sensitive. Payments go through Google Play, and
-      ads are delivered over encrypted connections by Unity's software.
+      The game stores nothing sensitive. Payments go through Google Play, ads
+      are delivered over encrypted connections by Unity's software, and Google
+      Play Games sends your cloud save over encrypted (HTTPS) connections.
     </p>
 
     <h2>Changes to this policy</h2>
